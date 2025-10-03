@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Puzzel</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+    }
+
+    body {
+        height: 80vh;
+        background: linear-gradient(#2193b0, #6dd5ed);
+    }
+
+    .container {
+        margin: auto;
+        height: 300px;
+        margin-top: 10%;
+        width: 300px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-content: space-between;
+
+    }
+
+
+
+
+    .btn {
+        width: 80px;
+        height: 80px;
+        margin: 10px;
+        border: none;
+        border-radius: 15px;
+        font-size: 24px;
+        font-weight: bold;
+        color: #fff;
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+        background: linear-gradient(135deg, #00c6ff, #0072ff);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+    }
+    .btn:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 18px rgba(0, 0, 0, 0.35);
+        background: linear-gradient(135deg, #0072ff, #00c6ff);
+    }
+    .btn:active {
+        transform: scale(0.95);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+</style>
+
+<body>
+    <div class="container">
+        <input type="button" class="btn btn1" id="btn1" value="1" onclick="swapValues1()">
+        <input type="button" class="btn btn2" id="btn2" value="2" onclick="swapValues2()">
+        <input type="button" class="btn btn3" id="btn3" value="3" onclick="swapValues3()">
+        <input type="button" class="btn btn4" id="btn4" value="4" onclick="swapValues4()">
+        <input type="button" class="btn btn5" id="btn5" value="5" onclick="swapValues5()">
+        <input type="button" class="btn btn6" id="btn6" value="6" onclick="swapValues6()">
+        <input type="button" class="btn btn7" id="btn7" value="7" onclick="swapValues7()">
+        <input type="button" class="btn btn8" id="btn8" value="8" onclick="swapValues8()">
+        <input type="button" class="btn btn9" id="btn9" value="" onclick="swapValues9()">
+    </div>
+
+    <script>
+
+        let val_btn1 = document.getElementById("btn1").value
+        let val_btn2 = document.getElementById("btn2").value
+        let val_btn3 = document.getElementById("btn3").value
+        let val_btn4 = document.getElementById("btn4").value
+        let val_btn5 = document.getElementById("btn5").value
+        let val_btn6 = document.getElementById("btn6").value
+        let val_btn7 = document.getElementById("btn7").value
+        let val_btn8 = document.getElementById("btn8").value
+        let val_btn9 = document.getElementById("btn9").value
+
+        function swapValues1() {
+            let val_btn1 = document.getElementById("btn1").value
+            let val_btn2 = document.getElementById("btn2").value
+            let val_btn4 = document.getElementById("btn4").value
+
+            if (val_btn2 == "") {
+                document.getElementById("btn2").value = val_btn1
+                document.getElementById("btn1").value = "";
+            }
+            else if (val_btn4 == "") {
+                document.getElementById("btn4").value = val_btn1
+                document.getElementById("btn1").value = "";
+            }
+        }
+
+        function swapValues2() {
+            let val_btn5 = document.getElementById("btn5").value
+            let val_btn1 = document.getElementById("btn1").value
+            let val_btn2 = document.getElementById("btn2").value
+            let val_btn3 = document.getElementById("btn3").value
+
+            if (val_btn1 == "") {
+                document.getElementById("btn1").value = val_btn2
+                document.getElementById("btn2").value = "";
+
+            }
+            else if (val_btn3 == "") {
+                document.getElementById("btn3").value = val_btn2
+                document.getElementById("btn2").value = "";
+            }
+            else if (val_btn5 == "") {
+                document.getElementById("btn5").value = val_btn2
+                document.getElementById("btn2").value = "";
+            }
+        }
+        function swapValues3() {
+            let val_btn2 = document.getElementById("btn2").value
+            let val_btn3 = document.getElementById("btn3").value
+            let val_btn6 = document.getElementById("btn6").value
+
+            if (val_btn2 == "") {
+                document.getElementById("btn2").value = val_btn3
+                document.getElementById("btn3").value = "";
+            }
+            else if (val_btn6 == "") {
+                document.getElementById("btn6").value = val_btn3
+                document.getElementById("btn3").value = "";
+            }
+        }
+        function swapValues4() {
+            let val_btn1 = document.getElementById("btn1").value
+            let val_btn5 = document.getElementById("btn5").value
+            let val_btn7 = document.getElementById("btn7").value
+            let val_btn4 = document.getElementById("btn4").value
+
+            if (val_btn1 == "") {
+                document.getElementById("btn1").value = val_btn4;
+                document.getElementById("btn4").value = "";
+            }
+            else if (val_btn5 == "") {
+                document.getElementById("btn5").value = val_btn4
+                document.getElementById("btn4").value = "";
+            }
+            else if (val_btn7 == "") {
+                document.getElementById("btn7").value = val_btn4
+                document.getElementById("btn4").value = "";
+            }
+        }
+        function swapValues5() {
+            let val_btn2 = document.getElementById("btn2").value
+            let val_btn4 = document.getElementById("btn4").value
+            let val_btn6 = document.getElementById("btn6").value
+            let val_btn8 = document.getElementById("btn8").value
+            let val_btn5 = document.getElementById("btn5").value
+
+
+            if (val_btn2 == "") {
+                document.getElementById("btn2").value = val_btn5;
+                document.getElementById("btn5").value = "";
+            }
+            else if (val_btn4 == "") {
+                document.getElementById("btn4").value = val_btn5
+                document.getElementById("btn5").value = "";
+            }
+            else if (val_btn6 == "") {
+                document.getElementById("btn6").value = val_btn5
+                document.getElementById("btn5").value = "";
+            }
+            else if (val_btn8 == "") {
+                document.getElementById("btn8").value = val_btn5
+                document.getElementById("btn5").value = "";
+            }
+        }
+        function swapValues6() {
+            let val_btn3 = document.getElementById("btn3").value
+            let val_btn5 = document.getElementById("btn5").value
+            let val_btn9 = document.getElementById("btn9").value
+            let val_btn6 = document.getElementById("btn6").value
+
+            if (val_btn3 == "") {
+                document.getElementById("btn3").value = val_btn6;
+                document.getElementById("btn6").value = "";
+            }
+            else if (val_btn5 == "") {
+                document.getElementById("btn5").value = val_btn6
+                document.getElementById("btn6").value = "";
+            }
+            else if (val_btn9 == "") {
+                document.getElementById("btn9").value = val_btn6
+                document.getElementById("btn6").value = "";
+            }
+        }
+        function swapValues7() {
+            let val_btn4 = document.getElementById("btn4").value
+            let val_btn7 = document.getElementById("btn7").value
+            let val_btn8 = document.getElementById("btn8").value
+
+            if (val_btn4 == "") {
+                document.getElementById("btn4").value = val_btn7;
+                document.getElementById("btn7").value = "";
+            }
+            else if (val_btn8 == "") {
+                document.getElementById("btn8").value = val_btn7
+                document.getElementById("btn7").value = "";
+            }
+        }
+        function swapValues8() {
+            let val_btn7 = document.getElementById("btn7").value
+            let val_btn5 = document.getElementById("btn5").value
+            let val_btn9 = document.getElementById("btn9").value
+            let val_btn8 = document.getElementById("btn8").value
+
+            if (val_btn7 == "") {
+                document.getElementById("btn7").value = val_btn8;
+                document.getElementById("btn8").value = "";
+            }
+            else if (val_btn5 == "") {
+                document.getElementById("btn5").value = val_btn8
+                document.getElementById("btn8").value = "";
+            }
+            else if (val_btn9 == "") {
+                document.getElementById("btn9").value = val_btn8
+                document.getElementById("btn8").value = "";
+            }
+        }
+
+        function swapValues9() {
+            let val_btn6 = document.getElementById("btn6").value
+            let val_btn9 = document.getElementById("btn9").value
+            let val_btn8 = document.getElementById("btn8").value
+
+            if (val_btn6 == "") {
+                document.getElementById("btn6").value = val_btn9;
+                document.getElementById("btn9").value = "";
+            }
+            else if (val_btn8 == "") {
+                document.getElementById("btn8").value = val_btn9
+                document.getElementById("btn9").value = "";
+            }
+        }
+
+    </script>
+</body>
+
+</html>
